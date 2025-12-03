@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Menu - FoodieExpress</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <h1>FoodieExpress</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="cart.html">Cart</a>
+        </nav>
+    </header>
+    <main>
+        <h2>Our Menu</h2>
+        <div class="menu-item">
+            <h3>Pizza</h3>
+            <p>$10</p>
+            <button onclick="addToCart('Pizza', 10)">Add to Cart</button>
+        </div>
+        <div class="menu-item">
+            <h3>Burger</h3>
+            <p>$8</p>
+            <button onclick="addToCart('Burger', 8)">Add to Cart</button>
+        </div>
+        <!-- Add more items -->
+    </main>
+    <script src="js/script.js"></script>
+</body>
+</html>
